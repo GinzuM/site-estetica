@@ -1,87 +1,96 @@
 const SITE_CONFIG = {
   // Identidade e Contato
-  nome: "Estética Terapêutica Vânia Maria",
-  slogan: "Cuidado terapêutico e estética personalizada para o seu bem-estar.",
-  subtituloHero: "Atendimento individualizado no Centro de Ibiúna focado em equilíbrio corporal, alívio de tensões e saúde da pele.",
-  whatsapp: "5515981172937", // Apenas números com DDI (55) + DDD
-  mensagemWhatsapp: "Olá! Vi o site da Estética Terapêutica Vânia Maria e gostaria de agendar um horário.",
-  instagram: "", // Deixe vazio "" se o cliente não tiver; o botão se oculta sozinho
+  nome: "Spazio Estética e Saúde",
+  slogan: "Estética avançada e saúde integrativa com a Dra. Suzana Santos.",
+  subtituloHero: "Protocolos personalizados no Centro de Ibiúna voltados para resultados reais, segurança clínica e bem-estar.",
+  whatsapp: "5515997718162",
+  mensagemWhatsapp: "Olá! Vi o site da Spazio Estética e Saúde e gostaria de agendar uma avaliação.",
+  instagram: "",
 
-  // Localização e Horários
-  endereco: "Rua XV de Novembro, 238 - Sala 4, Centro - Ibiúna/SP",
+  // Localização e Horários (confirmar horários exatos no fechamento)
+  endereco: "Rua XV de Novembro, 238 - Centro - Ibiúna/SP",
   horarios: [
-    "Segunda a Sexta: 08h30 às 17h00",
-    "Sábado: 08h30 às 12h30",
+    "Segunda a Sexta: 09h00 às 18h00",
+    "Sábado: 09h00 às 13h00",
     "Domingo: Fechado"
   ],
-  pagamentos: "Aceitamos Cartão de Crédito, Débito, PIX e Aproximação (NFC).",
-  // Cole aqui o src do iframe do Google Maps (Compartilhar -> Incorporar um mapa)
+  pagamentos: "Aceitamos Cartão de Crédito, Débito e Pagamento por Aproximação (NFC).",
   mapaIframeUrl: "https://www.google.com/maps?q=Rua+XV+de+Novembro,+238,+Ibiuna,+SP&output=embed",
 
-  // Imagens (Use links WebP ou pasta local ./assets/foto.webp)
+  // Imagens (Unsplash WebP temporárias para demonstração)
   imagens: {
-    hero: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80",
-    sobre: "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=800&q=80"
+    hero: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=80",
+    sobre: "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=800&q=80"
   },
 
-  // Diferenciais (3 pilares curtos)
+  // Diferenciais
   diferenciais: [
     {
-      titulo: "Atendimento Individualizado",
-      texto: "Protocolos adaptados à necessidade real do seu corpo e da sua pele, sem pressa."
+      titulo: "Avaliação Individualizada",
+      texto: "Cada protocolo é definido após análise clínica das necessidades da sua pele e do seu corpo."
     },
     {
-      titulo: "Ambiente Reservado",
-      texto: "Sala preparada para proporcionar silêncio, conforto e desconexão da rotina."
+      titulo: "Foco em Saúde e Estética",
+      texto: "Procedimentos conduzidos com critério técnico, priorizando segurança e naturalidade."
     },
     {
-      titulo: "Experiência Consolidada",
-      texto: "Atuação contínua em estética terapêutica e massoterapia desde 2019."
+      titulo: "Localização Central",
+      texto: "Atendimento em espaço estruturado e de fácil acesso no Centro de Ibiúna."
     }
   ],
 
-  // Serviços (Adicione ou remova blocos livremente)
+  // Serviços
   servicos: [
     {
-      titulo: "Massoterapia Terapêutica",
-      descricao: "Técnicas manuais focadas no alívio de dores musculares, tensões acumuladas e melhora da circulação.",
-      mensagemBotao: "Olá! Gostaria de saber mais sobre a Massoterapia Terapêutica."
-    },
-    {
-      titulo: "Drenagem Linfática",
-      descricao: "Estimulação suave do sistema linfático para redução de inchaço, retenção de líquidos e bem-estar geral.",
-      mensagemBotao: "Olá! Gostaria de agendar uma sessão de Drenagem Linfática."
-    },
-    {
       titulo: "Estética Facial",
-      descricao: "Cuidados voltados para limpeza profunda, hidratação e revitalização da pele com ativos selecionados.",
-      mensagemBotao: "Olá! Gostaria de informações sobre os procedimentos de Estética Facial."
+      descricao: "Limpeza de pele profunda, revitalização, hidratação intensiva e cuidados voltados para a saúde da pele.",
+      mensagemBotao: "Olá! Gostaria de saber mais sobre os procedimentos de Estética Facial."
     },
     {
-      titulo: "Protocolos Corporais",
-      descricao: "Tratamentos personalizados combinando técnicas manuais para modelagem, relaxamento e saúde tecidual.",
-      mensagemBotao: "Olá! Gostaria de conhecer os Protocolos Corporais."
+      titulo: "Tratamentos Corporais",
+      descricao: "Protocolos personalizados para modelagem corporal, drenagem e melhora do aspecto da pele.",
+      mensagemBotao: "Olá! Gostaria de informações sobre os Tratamentos Corporais."
+    },
+    {
+      titulo: "Terapias e Bem-Estar",
+      descricao: "Atendimentos focados no alívio de tensões, equilíbrio físico e recuperação da rotina.",
+      mensagemBotao: "Olá! Gostaria de conhecer os atendimentos de Terapias e Bem-Estar."
+    },
+    {
+      titulo: "Avaliação Personalizada",
+      descricao: "Consulta inicial para mapear seus objetivos e montar um plano de tratamento sob medida.",
+      mensagemBotao: "Olá! Gostaria de agendar uma Avaliação Personalizada com a Dra. Suzana."
     }
   ],
 
   // Seção Sobre
   sobre: {
-    titulo: "Cuidado que une técnica e acolhimento",
+    titulo: "Cuidado clínico aliado à estética",
     paragrafos: [
-      "Na Estética Terapêutica Vânia Maria, cada atendimento é planejado de forma exclusiva. Mais do que procedimentos estéticos, o foco está em devolver leveza, aliviar tensões do dia a dia e promover saúde.",
-      "Localizada no coração de Ibiúna, nossa sala oferece um espaço tranquilo e reservado para você cuidar de si com segurança e atenção aos detalhes."
+      "A Spazio Estética e Saúde, conduzida pela Dra. Suzana Santos, une conhecimento técnico e atendimento humanizado para entregar resultados consistentes.",
+      "Localizada na Rua XV de Novembro, no Centro de Ibiúna, a clínica oferece um ambiente preparado para cuidar da sua autoestima e da sua saúde com atenção individual."
     ]
   },
 
-  // Avaliações (Prova Social)
+  // Avaliações reais retiradas do Google Maps
   avaliacoes: [
     {
-      autor: "Cliente verificado no Google",
-      texto: "Atendimento impecável, ambiente super calmo e mãos excelentes. Saí renovada da sessão."
+      autor: "Avaliação no Google",
+      texto: "Excelente! Ótimo atendimento. Profissionais extremamente capacitadas, super simpáticas. Recomendo!!"
     },
     {
-      autor: "Cliente verificado no Google",
-      texto: "Profissional muito atenciosa e pontual. Recomendo para quem busca resultado e relaxamento de verdade."
+      autor: "Avaliação no Google",
+      texto: "Atendimento com excelência e os resultados superaram as minhas expectativas! Nota 100000. Arrasaram demais!"
+    },
+    {
+      autor: "Avaliação no Google",
+      texto: "Excelente espaço com localização acessível! E com diversos procedimentos incríveis."
+    },
+    {
+      autor: "Avaliação no Google",
+      texto: "As melhores de Ibiúna, sem dúvidas!"
     }
+    // Opção extra caso queira trocar alguma acima:
+    // { autor: "Avaliação no Google", texto: "Excelente Clínica. Atendimento nota 1000." }
   ]
 };

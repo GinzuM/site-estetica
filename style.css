@@ -1,19 +1,16 @@
 :root {
-  /* Paleta Curinga (Altere aqui para cada cliente) */
-  --cor-primaria: #5F7161;       /* Verde-sálvia */
-  --cor-primaria-hover: #4A5A4C;
-  --cor-fundo: #FAF9F6;          /* Off-white quente */
-  --cor-fundo-alt: #F2EFE9;      /* Bege suave para alternar seções */
+  --cor-primaria: #9E6B52;       /* Terracota suave */
+  --cor-primaria-hover: #82553F;
+  --cor-fundo: #FBF9F7;
+  --cor-fundo-alt: #F3ECE7;
   --cor-superficie: #FFFFFF;
-  --cor-texto: #2C2C2C;          /* Chumbo suave (melhor que preto puro) */
-  --cor-texto-suave: #5E5E5E;
-  --cor-borda: #E5E0D8;
+  --cor-texto: #2B2624;
+  --cor-texto-suave: #5E5550;
+  --cor-borda: #E6DDD6;
 
-  /* Tipografia */
   --fonte-titulo: 'Playfair Display', Georgia, serif;
   --fonte-corpo: 'Plus Jakarta Sans', -apple-system, sans-serif;
 
-  /* Layout */
   --radius: 10px;
   --max-width: 1120px;
 }
